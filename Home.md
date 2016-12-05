@@ -34,10 +34,3 @@ Steps:
 Tings to fix:
 - [ ] Colors of lines in score plot change when boxes are checked/unchecked
 - [ ] X-axis scale labels overlap (also, set to only show multiples of 20/40?)
-
-
-A silo-less thought-partnership by:
-
-Co-Founder, Chief Technical Director, and Director of Match-Based Programming Isaac Ahuvia
-
-Co-Founder, Chief Thought Leader, and Director of Points-Based Programming Timi Koyejo
