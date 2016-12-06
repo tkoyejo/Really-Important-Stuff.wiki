@@ -1,17 +1,31 @@
-## **In-file commenting
+## In-file commenting
 
-    #test 
-    code
+    #########################
+    ## Ping Pong Shiny App ##
+    #########################
+
+    ####  Top-level collapsible header  ####
+    #this is where you clear the environment, or load packages
+    
+    ## Subheader about a section of code within the top-level section
+    #Describing the code directly below me. You can offset arguments within functions with line breaks...
+    select(df,
+           var1, var2) #You can comment out here too
+    
+    #And keep a clear line between different functions
+    sum(df)
+    
+    #Larger loops, if statements, and functions with other functions/code within them should be offset
+    function(x) {
+      
+      print(sum(x))
+    
+    }
+    
+    ####  Header 2  ####
 
 
-
-&&&&&&&&&&&&&&&
-&& Ping Pong Shiny App &&
-&&     Branch Name     &&
-&&&&&&&&&&&&&&&&&&&&&&&&&
-
-
-## **Order of Files:**
+## Order of Files:
 
 Data prep (load previous df(s), save df(s) at end)
   
