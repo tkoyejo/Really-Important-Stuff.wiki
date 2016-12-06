@@ -31,6 +31,10 @@ Steps:
 - [x] Combine all RShiny code into single page/domain - __*Isaac*__
   - [ ] Reformat pages
 
-Tings to fix:
+Things to fix:
 - [ ] Colors of lines in score plot change when boxes are checked/unchecked
 - [ ] X-axis scale labels overlap (also, set to only show multiples of 20/40?)
+
+Extra Bullshit:
+
+- [ ] Plot distribution of time of games
