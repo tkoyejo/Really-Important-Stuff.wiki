@@ -1,5 +1,5 @@
 To-do
--  [ ] Create dfPoint which has raw point data
+-  [x] Create dfPoint which has raw point data
 -  [ ] Create Function which understand rules of Table Tennis to create a "Current Server" Indicator
 -  [ ] Create Current Score Variable
 -  [ ] Create the score variable (Isaac/Timi)
