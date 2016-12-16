@@ -5,7 +5,7 @@ To-do
 -  [ ] Create the score variable (Isaac/Timi)
 
 Metrics:
--  [ ] Comeback Indicator
+-  [ ] Comeback Indicator (Comeback defined as winning after down by 5 pts and someone has 15 pts)
 -  [ ] Serve Streak
 -  [ ] Points won Streak
 -  [ ] Percent of Serves Unreturned
