@@ -1,7 +1,7 @@
 To-do
 -  [x] Create dfPoint which has raw point data
 -  [X] Create a "Current Server" Indicator
--  [ ] Create Current Score Variable
+-  [X] Create Current Score Variable
 -  [ ] Create the score variable (Isaac/Timi)
 
 Metrics:
