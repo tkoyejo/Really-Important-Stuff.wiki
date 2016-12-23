@@ -6,7 +6,7 @@ Steps:
   - [x] Scraping.R - __*Isaac*__
   - [x] Data Cleaning.R - __*Isaac*__
   - [x] Data Manipulation.R - __*Isaac*__
-  - [ ] Create dfPoint.R - __*Timi*__ (loads dfMatch, creates and saves dfPoint)
+  - [X] Create dfPoint.R - __*Timi*__ (loads dfMatch, creates and saves dfPoint)
     - May want separate .R file for QC stuff, using final score variables to fix errors in point-by-point data as needed
   - [ ] Update dfMatch.R - __*Timi*__ (with new match-level variables that you need dfPoint for, like comback)
 - [ ] Create code for analyses - __*Both*__
@@ -25,7 +25,8 @@ Steps:
     - [x] ScorePlot.R - __*Isaac*__
     - [x] DominanceIndexPlot.R - __*Isaac*__
   - [ ] Point-based metrics - __*Timi*__
-    - [ ] TBD - __*Timi*__
+    - [X] Serve by Serve Plot - __*Timi*__
+    - [ ] In-Match Metrics (e.g. number of unreturned serves in a game) - __*Timi*__
   - [ ] Filterable "view our data" tab with dataset - __*Either*__
 - [x] Publish app with shinyapps.io - __*Isaac*__
 - [x] Combine all RShiny code into single page/domain - __*Isaac*__
