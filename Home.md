@@ -36,6 +36,6 @@ Things to fix:
 - [ ] Colors of lines in score plot change when boxes are checked/unchecked
 - [ ] X-axis scale labels overlap (also, set to only show multiples of 20/40?)
 
-Extra Bullshit:
+Extra Extra:
 
 - [ ] Plot distribution of time of games
